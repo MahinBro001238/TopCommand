@@ -1,0 +1,16 @@
+name: TopCommand
+version: 1.0.0
+main: com.mahin.Plugin
+description: Teleport yourself or another player to the highest block
+author: MahinBro001238
+website: https://github.com/MahinBro001238
+permissions:
+  topcommand.top:
+    description: The permission needed to use the /top command
+    default: true
+  topcommand.other:
+    description: The permission needed to use /top to teleport another player
+    default: op
+commands:
+  top:
+    description: The Top Command main command

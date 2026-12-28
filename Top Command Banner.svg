@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Top Command</title><desc id="desc">Top Command logo component and title on the shared charcoal dotted banner.</desc>
+  <defs>
+    <pattern id="dots" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="2" fill="#303030"/></pattern>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8D7BFF"/><stop offset="1" stop-color="#5B53D8"/></linearGradient><linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4743A9"/><stop offset="1" stop-color="#292B6B"/></linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="#252525"/>
+  <rect width="1280" height="640" fill="url(#dots)"/>
+  <rect x="7" y="7" width="1266" height="626" fill="none" stroke="#555555" stroke-width="2"/>
+  <rect x="13" y="13" width="1254" height="614" fill="none" stroke="#383838" stroke-width="2"/>
+  <g fill="#454545">
+    <rect x="22" y="22" width="12" height="12"/><rect x="22" y="22" width="30" height="4"/><rect x="22" y="22" width="4" height="30"/>
+    <rect x="1246" y="22" width="12" height="12"/><rect x="1228" y="22" width="30" height="4"/><rect x="1254" y="22" width="4" height="30"/>
+    <rect x="22" y="606" width="12" height="12"/><rect x="22" y="614" width="30" height="4"/><rect x="22" y="588" width="4" height="30"/>
+    <rect x="1246" y="606" width="12" height="12"/><rect x="1228" y="614" width="30" height="4"/><rect x="1254" y="588" width="4" height="30"/>
+  </g>
+  <g id="logo-component"><g transform="translate(265 320) scale(1.049)">
+  <path d="M0 -125L115 -60L0 8L-115 -60Z" fill="#B9AEFF"/><path d="M-115 -60L0 8V142L-115 75Z" fill="url(#front)"/><path d="M0 8L115 -60V75L0 142Z" fill="url(#side)"/><path d="M0 -91L-43 -48L-19 -48V23H19V-48H43Z" transform="translate(0 41.56)" fill="#FFFFFF"/>
+</g></g>
+  <line x1="517" y1="145" x2="517" y2="495" stroke="#414141" stroke-width="2"/>
+  <g id="banner-title" font-family="'DejaVu Sans','Liberation Sans',Arial,sans-serif" font-weight="300" text-anchor="middle">
+    <text x="898" y="280" font-size="94" letter-spacing="7" fill="#eeeeee">Top</text>
+    <line x1="580" y1="320" x2="1215" y2="320" stroke="#414141" stroke-width="2"/>
+    <line x1="580" y1="320" x2="625" y2="320" stroke="#8D7BFF" stroke-width="2"/>
+    <line x1="1170" y1="320" x2="1215" y2="320" stroke="#8D7BFF" stroke-width="2"/>
+    <polygon points="898,310 908,320 898,330 888,320" fill="#8D7BFF"/>
+    <text x="898" y="430" font-size="94" letter-spacing="7" fill="#8D7BFF">Command</text>
+  </g>
+</svg>
